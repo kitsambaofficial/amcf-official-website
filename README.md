@@ -1,4 +1,4 @@
-# Allen Mutonyi Community Foundation (AMCF)
+# Allen Mukoya Community Foundation (AMCF)
 
 AMCF's independent charity website starter, featuring a navy, gold and white responsive design.
 
