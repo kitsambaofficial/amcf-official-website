@@ -4,3 +4,39 @@
 
 .editorial-copy p+p{margin-top:15px}.editorial-copy article{padding:32px 0}.editorial-copy p{max-width:75ch}.program-row p{max-width:65ch}.detail-intro .value a{text-decoration:underline;text-underline-offset:4px}.detail-intro .primarybtn{margin-top:14px}.footerinner>div>a:not(.logo){font-size:13px;text-decoration:underline}.gallery-grid article p{font-size:15px;line-height:1.7}
 .whatsapp-float{position:fixed;bottom:24px;right:24px;z-index:100;display:inline-flex;align-items:center;gap:9px;padding:13px 17px;border-radius:50px;background:var(--navy);color:#fff;border:1px solid #ffffff70;box-shadow:0 5px 20px #00000036;font-size:14px;font-weight:700}.whatsapp-float:hover,.whatsapp-link:hover{filter:brightness(1.25)}.whatsapp-float:focus-visible,.whatsapp-link:focus-visible{outline:3px solid var(--fg);outline-offset:4px}.whatsapp-float svg,.whatsapp-link svg{flex-shrink:0}.footer-contact{display:grid;gap:12px;margin-top:18px}.footer-contact a{display:flex;align-items:center;gap:8px;font-size:14px;overflow-wrap:anywhere}.footer-contact a:hover{text-decoration:underline}.footer-contact svg{width:18px;height:18px;flex-shrink:0}.contact-actions{margin-top:20px;gap:10px}.contact-actions .primarybtn{margin-top:0}.copyright{padding-bottom:48px}@media(max-width:600px){.whatsapp-float{right:16px;bottom:calc(16px + env(safe-area-inset-bottom));width:54px;height:54px;padding:0;justify-content:center}.whatsapp-float span{display:none}.contact-actions{align-items:flex-start}.contact-actions a{font-size:13px}.copyright{padding-bottom:65px}}
+.foundation-photo {
+  min-width: 0;
+  margin: 0;
+}
+.foundation-photo-frame {
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg);
+}
+.foundation-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.foundation-photo--portrait {
+  width: 100%;
+  max-width: 360px;
+  justify-self: center;
+}
+.foundation-photo figcaption {
+  padding: 10px 2px 0;
+  font-size: .875rem;
+  line-height: 1.5;
+}
+.album-heading {
+  margin: 0 0 24px;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+}
+.photo-gallery-link {
+  margin-left: 0;
+  margin-top: 12px;
+  display: flex;
+  width: fit-content;
+}
