@@ -92,3 +92,7 @@ nav{border-top:1px solid var(--line)}.navlinks{justify-content:space-between;pad
 .gallery-grid:has(> .foundation-photo:nth-child(2).foundation-photo--portrait):has(> .foundation-photo:nth-child(3):last-child)> :nth-child(2){order:-1}
 .gallery-grid:has(> .foundation-photo:nth-child(2).foundation-photo--portrait):has(> .foundation-photo:nth-child(3):last-child)> :nth-child(2) .foundation-photo-frame{aspect-ratio:3/4;max-height:540px}
 }
+
+/* Full-bleed gallery photography, including mobile and mosaic frames */
+.gallery-grid > .foundation-photo .foundation-photo-frame{padding:0;overflow:hidden;position:relative}
+.gallery-grid > .foundation-photo .foundation-photo-frame img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;border-radius:0}
